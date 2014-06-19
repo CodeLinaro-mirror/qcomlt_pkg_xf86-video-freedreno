@@ -1,0 +1,11 @@
+xf86-video-freedreno (1.0.0+git7+076cad8-2) unstable; urgency=medium
+
+  * Add xorg configuration file
+
+ -- Fathi Boudra <fabo@debian.org>  Wed, 21 May 2014 20:23:20 +0300
+
+xf86-video-freedreno (1.0.0+git7+076cad8-1) unstable; urgency=low
+
+  * Initial release
+
+ -- Fathi Boudra <fabo@debian.org>  Mon, 10 Mar 2014 19:12:22 +0200

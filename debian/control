@@ -1,0 +1,57 @@
+Source: xf86-video-freedreno
+Section: x11
+Priority: optional
+Maintainer: Fathi Boudra <fabo@debian.org>
+Build-Depends: debhelper (>= 8),
+               dh-autoreconf,
+               libdrm-dev (>= 2.4.47),
+               libudev-dev,
+               libxatracker-dev,
+               pkg-config,
+               quilt,
+               xserver-xorg-dev (>= 2:1.9.4),
+               xutils-dev
+Standards-Version: 3.9.4
+
+Package: xserver-xorg-video-freedreno
+Architecture: armhf
+Pre-Depends: ${misc:Pre-Depends}
+Depends: ${misc:Depends}, ${shlibs:Depends}, ${xviddriver:Depends}
+Provides: ${xviddriver:Provides}
+Description: X.Org driver for Adreno mobile GPUs
+ This is an Open-Source X.Org graphic driver for Adreno mobile GPUs.
+ The driver supports either the drm/msm kernel driver (recommended) or
+ kgsl+fbdev (for compatibility with android kernel). In the former case,
+ it supports xrandr, page flipping, hardware cursor, etc...
+ .
+ freedreno supports the z180, a22x, and a3xx mobile GPUs (as found in
+ APQ8060, APQ8060A, APQ8064, APQ8x74, etc...)
+ .
+ More information about X.Org can be found at:
+  * <URL:http://www.X.org>
+  * <URL:http://xorg.freedesktop.org>
+  * <URL:http://lists.freedesktop.org/mailman/listinfo/xorg>
+
+Package: xserver-xorg-video-freedreno-dbg
+Architecture: armhf
+Section: debug
+Priority: extra
+Pre-Depends: ${misc:Pre-Depends}
+Depends: xserver-xorg-video-freedreno (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends}
+Description: X.Org driver for Adreno mobile GPUs (debug symbols)
+ This is an Open-Source X.Org graphic driver for Adreno mobile GPUs.
+ The driver supports either the drm/msm kernel driver (recommended) or
+ kgsl+fbdev (for compatibility with android kernel). In the former case,
+ it supports xrandr, page flipping, hardware cursor, etc...
+ .
+ freedreno supports the z180, a22x, and a3xx mobile GPUs (as found in
+ APQ8060, APQ8060A, APQ8064, APQ8x74, etc...)
+ .
+ More information about X.Org can be found at:
+  * <URL:http://www.X.org>
+  * <URL:http://xorg.freedesktop.org>
+  * <URL:http://lists.freedesktop.org/mailman/listinfo/xorg>
+ .
+ This package contains debugging symbols for xserver-xorg-video-freedreno.
