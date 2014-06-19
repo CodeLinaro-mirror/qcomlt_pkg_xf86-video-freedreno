@@ -1,3 +1,9 @@
+xf86-video-freedreno (1.1.0-0ubuntu0~linaro1) trusty; urgency=medium
+
+  * Update upstream to 1.1.0
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Thu, 19 Jun 2014 15:04:49 +0000
+
 xf86-video-freedreno (1.0.0+git7+076cad8-2) unstable; urgency=medium
 
   * Add xorg configuration file
