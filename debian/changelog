@@ -1,3 +1,9 @@
+xf86-video-freedreno (1.2.0-0ubuntu0~linaro1) utopic; urgency=medium
+
+  * Update upstream to 1.2.0
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Fri, 03 Oct 2014 12:23:05 +0000
+
 xf86-video-freedreno (1.1.0-0ubuntu0~linaro2) trusty; urgency=medium
 
   * Re-upload now that mesa 10.2 is available in the archive

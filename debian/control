@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Fathi Boudra <fabo@debian.org>
 Build-Depends: debhelper (>= 8),
                dh-autoreconf,
-               libdrm-dev (>= 2.4.47),
+               libdrm-dev (>= 2.4.54),
                libudev-dev,
                libxatracker-dev,
                pkg-config,
