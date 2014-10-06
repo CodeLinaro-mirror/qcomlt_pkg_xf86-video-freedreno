@@ -20,3 +20,6 @@
 
 AUTOMAKE_OPTIONS = foreign
 SUBDIRS = src man conf
+
+EXTRA_DIST = \
+	autogen.sh
